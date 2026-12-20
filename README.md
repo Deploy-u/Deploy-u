@@ -5,7 +5,7 @@
 
 # 💫 About Me:
 
-Hey there! 👋 I'm Satyam Kumar, a B.Tech Mechanical Engineering student at PDPM IIITDM Jabalpur. I am passionate about mechanical design, fluid dynamics, and mechatronics.
+Hey there! 👋 I'm Satyam Kumar, a B.Tech Mechanical Engineering student at PDPM IIITDM Jabalpur. 
 
 ⚙️ I enjoy bridging the gap between core mechanical systems and modern technology through simulation, hardware integration, and data analysis.
 
